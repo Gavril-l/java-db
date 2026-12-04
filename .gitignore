@@ -1,0 +1,23 @@
+# Maven
+target/
+
+# Compiled class files
+*.class
+
+# IDE / editores
+.classpath
+.project
+.settings/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Datos de runtime
+datos/*.bin
+datos/*.db4o
+
+#log
+log.txt
+
