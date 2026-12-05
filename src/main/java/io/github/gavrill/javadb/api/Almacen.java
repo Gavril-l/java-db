@@ -15,7 +15,7 @@ public interface Almacen extends AutoCloseable {
   /**
    * El tamaño maximo de una llave. {@value}
    */
-  static final String KEY_MAX_SIZE = "65,535";
+  static final int KEY_MAX_SIZE = 65535;
 
   /**
    * Almacena un par "llave - valor".
